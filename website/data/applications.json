@@ -5,21 +5,21 @@
       "base_id": "cursor-ai-editor",
       "name": "Cursor AI Editor (x86_64)",
       "description": "AI-powered code editor built for programming with artificial intelligence",
-      "version": "3.34.14",
+      "version": "3.34.23",
       "architecture": "x86_64",
       "category": [
         "development"
       ],
       "appimage": {
-        "url": "https://downloads.cursor.com/production/7150af14776f93fecc5aa6e07b0ad37930f6e921/linux/x64/Cursor-3.34.14-x86_64.AppImage",
-        "size": "251.9 MB",
-        "checksum": "sha256:642ab5aed01b6544146ed84d965972ff8c7d323f85b2436c2f441e5df0b15571",
+        "url": "https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/linux/x64/Cursor-3.34.23-x86_64.AppImage",
+        "size": "252.0 MB",
+        "checksum": "sha256:c8dfdc4907853182ad437cd9e4c0b1a4702e1e291005aefdf70fab76d1c894c5",
         "architecture": "x86_64"
       },
       "converted_packages": {},
       "metadata": {
-        "icon": "/tmp/tmp8whfak2k/extracted/squashfs-root/co.anysphere.cursor.png",
-        "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmp8whfak2k/extracted/squashfs-root/co.anysphere.cursor.png'}",
+        "icon": "/tmp/tmph_sgjwa4/extracted/squashfs-root/co.anysphere.cursor.png",
+        "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmph_sgjwa4/extracted/squashfs-root/co.anysphere.cursor.png'}",
         "executable": "cursor %F",
         "mime_types": [
           "application/x-cursor-workspace"
@@ -29,10 +29,10 @@
       "source": {
         "website": "https://cursor.com",
         "api_url": "https://www.cursor.com/api/download?releaseTrack=stable&platform=linux-x64",
-        "commit_sha": "7150af14776f93fecc5aa6e07b0ad37930f6e921",
-        "release_date": "2026-12-13T23:14:57.678740+00:00"
+        "commit_sha": "33714e40ca193af7d35bce37ea8f21bc8f26ec32",
+        "release_date": "2026-12-15T04:06:48.523175+00:00"
       },
-      "last_updated": "2026-12-13T23:14:57.678758+00:00",
+      "last_updated": "2026-12-15T04:06:48.523191+00:00",
       "conversion_status": "pending"
     },
     {
@@ -40,15 +40,15 @@
       "base_id": "cursor-ai-editor",
       "name": "Cursor AI Editor (aarch64)",
       "description": "AI-powered code editor built for programming with artificial intelligence",
-      "version": "3.34.14",
+      "version": "3.34.23",
       "architecture": "aarch64",
       "category": [
         "development"
       ],
       "appimage": {
-        "url": "https://downloads.cursor.com/production/7150af14776f93fecc5aa6e07b0ad37930f6e921/linux/arm64/Cursor-3.34.14-aarch64.AppImage",
+        "url": "https://downloads.cursor.com/production/33714e40ca193af7d35bce37ea8f21bc8f26ec32/linux/arm64/Cursor-3.34.23-aarch64.AppImage",
         "size": "232.3 MB",
-        "checksum": "sha256:88b6e2b80bb1b3119a67fdb1b5785a2153543a33f39b6b4ae6f0b824aaa8dc0b",
+        "checksum": "sha256:2cbc83cbf44e1dee176ef1984d183f30cab6f30f925828a6673eff3f83765651",
         "architecture": "aarch64"
       },
       "converted_packages": {},
@@ -62,15 +62,15 @@
       "source": {
         "website": "https://cursor.com",
         "api_url": "https://www.cursor.com/api/download?releaseTrack=stable&platform=linux-arm64",
-        "commit_sha": "7150af14776f93fecc5aa6e07b0ad37930f6e921",
-        "release_date": "2026-12-13T23:15:02.093370+00:00"
+        "commit_sha": "33714e40ca193af7d35bce37ea8f21bc8f26ec32",
+        "release_date": "2026-12-15T04:06:55.287444+00:00"
       },
-      "last_updated": "2026-12-13T23:15:02.093394+00:00",
-      "conversion_status": "failed"
+      "last_updated": "2026-12-15T04:06:55.287463+00:00",
+      "conversion_status": "pending"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-13T23:15:02.119889+00:00",
+    "last_updated": "2026-12-15T04:06:55.316897+00:00",
     "total_applications": 2,
     "version": "1.0.0"
   }
