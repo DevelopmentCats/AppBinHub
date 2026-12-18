@@ -16,7 +16,32 @@
         "checksum": "sha256:cca9e7d81210bb2c77ceeedabbdb7c0d625e3dc9de33fb53e9ba9985a72007eb",
         "architecture": "x86_64"
       },
-      "converted_packages": {},
+      "converted_packages": {
+        "deb": {
+          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.35.11/cursor-ai-editor_3.35.11_amd64.deb",
+          "size": "304.9 MB",
+          "checksum": "sha256:ada6461a1fdcb83ec7ebe03c6f55bcfb781fafd256274087873ad3c4d882cb3f",
+          "architecture": "x86_64",
+          "status": "available",
+          "created": "2026-12-18T23:14:23.538670+00:00"
+        },
+        "rpm": {
+          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.35.11/cursor-ai-editor-3.35.11-1.x86_64.rpm",
+          "size": "255.9 MB",
+          "checksum": "sha256:1b2d7012b565d4fff9bed945f515fa7181143765191f3b1a8d42c48dabb0790f",
+          "architecture": "x86_64",
+          "status": "available",
+          "created": "2026-12-18T23:15:13.700215+00:00"
+        },
+        "tarball": {
+          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.35.11/cursor-ai-editor-3.35.11-x86_64.tar.gz",
+          "size": "294.2 MB",
+          "checksum": "sha256:e52bf18357a3e44618a09348148e93ce5c4957d0ca5a5f21f81df6fb46116e19",
+          "architecture": "x86_64",
+          "status": "available",
+          "created": "2026-12-18T23:15:35.891132+00:00"
+        }
+      },
       "metadata": {
         "icon": "/tmp/tmpapvy02yk/extracted/squashfs-root/co.anysphere.cursor.png",
         "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmpapvy02yk/extracted/squashfs-root/co.anysphere.cursor.png'}",
@@ -32,8 +57,8 @@
         "commit_sha": "5f33098fd15d430a926ed47b4670d4ee2d1ee805",
         "release_date": "2026-12-18T23:11:52.105947+00:00"
       },
-      "last_updated": "2026-12-18T23:11:52.105969+00:00",
-      "conversion_status": "pending"
+      "last_updated": "2026-12-18T23:15:35.891274+00:00",
+      "conversion_status": "completed"
     },
     {
       "id": "cursor-ai-editor-aarch64",
@@ -66,7 +91,7 @@
         "release_date": "2026-12-18T23:11:57.765184+00:00"
       },
       "last_updated": "2026-12-18T23:11:57.765210+00:00",
-      "conversion_status": "pending"
+      "conversion_status": "failed"
     }
   ],
   "metadata": {
