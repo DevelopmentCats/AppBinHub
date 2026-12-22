@@ -5,46 +5,21 @@
       "base_id": "cursor-ai-editor",
       "name": "Cursor AI Editor (x86_64)",
       "description": "AI-powered code editor built for programming with artificial intelligence",
-      "version": "3.35.11",
+      "version": "3.35.19",
       "architecture": "x86_64",
       "category": [
         "development"
       ],
       "appimage": {
-        "url": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/x64/Cursor-3.35.11-x86_64.AppImage",
-        "size": "252.4 MB",
-        "checksum": "sha256:cca9e7d81210bb2c77ceeedabbdb7c0d625e3dc9de33fb53e9ba9985a72007eb",
+        "url": "https://downloads.cursor.com/production/ce2cef4f36f84f4b6763c85bedfaa51fca51ce9c/linux/x64/Cursor-3.35.19-x86_64.AppImage",
+        "size": "252.5 MB",
+        "checksum": "sha256:acc5de748047fd1a276c5d3d913e75a8eacc7c381ccefe52ea9e0dc939fda34b",
         "architecture": "x86_64"
       },
-      "converted_packages": {
-        "deb": {
-          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.35.11/cursor-ai-editor_3.35.11_amd64.deb",
-          "size": "304.9 MB",
-          "checksum": "sha256:ada6461a1fdcb83ec7ebe03c6f55bcfb781fafd256274087873ad3c4d882cb3f",
-          "architecture": "x86_64",
-          "status": "available",
-          "created": "2026-12-18T23:14:23.538670+00:00"
-        },
-        "rpm": {
-          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.35.11/cursor-ai-editor-3.35.11-1.x86_64.rpm",
-          "size": "255.9 MB",
-          "checksum": "sha256:1b2d7012b565d4fff9bed945f515fa7181143765191f3b1a8d42c48dabb0790f",
-          "architecture": "x86_64",
-          "status": "available",
-          "created": "2026-12-18T23:15:13.700215+00:00"
-        },
-        "tarball": {
-          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.35.11/cursor-ai-editor-3.35.11-x86_64.tar.gz",
-          "size": "294.2 MB",
-          "checksum": "sha256:e52bf18357a3e44618a09348148e93ce5c4957d0ca5a5f21f81df6fb46116e19",
-          "architecture": "x86_64",
-          "status": "available",
-          "created": "2026-12-18T23:15:35.891132+00:00"
-        }
-      },
+      "converted_packages": {},
       "metadata": {
-        "icon": "/tmp/tmpew2y_o4v/extracted/squashfs-root/co.anysphere.cursor.png",
-        "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmpew2y_o4v/extracted/squashfs-root/co.anysphere.cursor.png'}",
+        "icon": "/tmp/tmpgfx5sk9q/extracted/squashfs-root/co.anysphere.cursor.png",
+        "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmpgfx5sk9q/extracted/squashfs-root/co.anysphere.cursor.png'}",
         "executable": "cursor %F",
         "mime_types": [
           "application/x-cursor-workspace"
@@ -54,26 +29,26 @@
       "source": {
         "website": "https://cursor.com",
         "api_url": "https://www.cursor.com/api/download?releaseTrack=stable&platform=linux-x64",
-        "commit_sha": "5f33098fd15d430a926ed47b4670d4ee2d1ee805",
-        "release_date": "2026-12-22T15:20:21.622127+00:00"
+        "commit_sha": "ce2cef4f36f84f4b6763c85bedfaa51fca51ce9c",
+        "release_date": "2026-12-22T23:58:57.360816+00:00"
       },
-      "last_updated": "2026-12-22T15:20:21.622148+00:00",
-      "conversion_status": "completed"
+      "last_updated": "2026-12-22T23:58:57.360839+00:00",
+      "conversion_status": "pending"
     },
     {
       "id": "cursor-ai-editor-aarch64",
       "base_id": "cursor-ai-editor",
       "name": "Cursor AI Editor (aarch64)",
       "description": "AI-powered code editor built for programming with artificial intelligence",
-      "version": "3.35.11",
+      "version": "3.35.19",
       "architecture": "aarch64",
       "category": [
         "development"
       ],
       "appimage": {
-        "url": "https://downloads.cursor.com/production/5f33098fd15d430a926ed47b4670d4ee2d1ee805/linux/arm64/Cursor-3.35.11-aarch64.AppImage",
-        "size": "231.0 MB",
-        "checksum": "sha256:8eab981c9df7c02f16ce10d6a33caf16bb098f0233961e07c796e1743e92d1f8",
+        "url": "https://downloads.cursor.com/production/ce2cef4f36f84f4b6763c85bedfaa51fca51ce9c/linux/arm64/Cursor-3.35.19-aarch64.AppImage",
+        "size": "231.1 MB",
+        "checksum": "sha256:6e7561fc9d274ebfc97fdd5dbc6bb0117e12c47a9c64edb757dd0a5fb42850cf",
         "architecture": "aarch64"
       },
       "converted_packages": {},
@@ -87,15 +62,15 @@
       "source": {
         "website": "https://cursor.com",
         "api_url": "https://www.cursor.com/api/download?releaseTrack=stable&platform=linux-arm64",
-        "commit_sha": "5f33098fd15d430a926ed47b4670d4ee2d1ee805",
-        "release_date": "2026-12-22T15:20:25.546406+00:00"
+        "commit_sha": "ce2cef4f36f84f4b6763c85bedfaa51fca51ce9c",
+        "release_date": "2026-12-22T23:59:01.957541+00:00"
       },
-      "last_updated": "2026-12-22T15:20:25.546430+00:00",
-      "conversion_status": "failed"
+      "last_updated": "2026-12-22T23:59:01.957566+00:00",
+      "conversion_status": "pending"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-22T15:20:25.563011+00:00",
+    "last_updated": "2026-12-22T23:59:01.983441+00:00",
     "total_applications": 2,
     "version": "1.0.0"
   }
