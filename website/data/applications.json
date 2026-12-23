@@ -16,7 +16,32 @@
         "checksum": "sha256:cdd31b2ac69031fd62f48d3b3e0b739b237c61ad9b6c4828f2a9136a425ad9d8",
         "architecture": "x86_64"
       },
-      "converted_packages": {},
+      "converted_packages": {
+        "deb": {
+          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.36.4/cursor-ai-editor_3.36.4_amd64.deb",
+          "size": "306.5 MB",
+          "checksum": "sha256:2b475c19d891082917605cf5c3d363406a325412e40577fcc0d47e68bad79748",
+          "architecture": "x86_64",
+          "status": "available",
+          "created": "2026-12-23T23:55:09.891813+00:00"
+        },
+        "rpm": {
+          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.36.4/cursor-ai-editor-3.36.4-1.x86_64.rpm",
+          "size": "258.6 MB",
+          "checksum": "sha256:5f4654e491dfe8f5c12c726063713b2270f2fc517520364fed108b72a55a546e",
+          "architecture": "x86_64",
+          "status": "available",
+          "created": "2026-12-23T23:56:01.055557+00:00"
+        },
+        "tarball": {
+          "url": "https://github.com/DevelopmentCats/AppBinHub/releases/download/cursor-ai-editor-v3.36.4/cursor-ai-editor-3.36.4-x86_64.tar.gz",
+          "size": "296.8 MB",
+          "checksum": "sha256:6570895dee47f164578d28da14d333658f1be466d61b15fbe778b9520e28faa3",
+          "architecture": "x86_64",
+          "status": "available",
+          "created": "2026-12-23T23:56:23.448002+00:00"
+        }
+      },
       "metadata": {
         "icon": "/tmp/tmpwc1ezj3w/extracted/squashfs-root/co.anysphere.cursor.png",
         "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmpwc1ezj3w/extracted/squashfs-root/co.anysphere.cursor.png'}",
@@ -32,8 +57,8 @@
         "commit_sha": "5bc9968f8fd296fb222e9752a5194c9ae05aa76c",
         "release_date": "2026-12-23T23:52:42.607995+00:00"
       },
-      "last_updated": "2026-12-23T23:52:42.608015+00:00",
-      "conversion_status": "pending"
+      "last_updated": "2026-12-23T23:56:23.448137+00:00",
+      "conversion_status": "completed"
     },
     {
       "id": "cursor-ai-editor-aarch64",
