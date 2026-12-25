@@ -43,8 +43,8 @@
         }
       },
       "metadata": {
-        "icon": "/tmp/tmpjmbsm8ye/extracted/squashfs-root/co.anysphere.cursor.png",
-        "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmpjmbsm8ye/extracted/squashfs-root/co.anysphere.cursor.png'}",
+        "icon": "/tmp/tmp2wl19vem/extracted/squashfs-root/co.anysphere.cursor.png",
+        "desktop_file": "{'name': 'Grok Build', 'description': 'The AI Code Editor.', 'executable': 'cursor %F', 'icon': 'co.anysphere.cursor', 'categories': ['TextEditor', 'Development', 'IDE'], 'mime_types': ['application/x-cursor-workspace'], 'icon_path': '/tmp/tmp2wl19vem/extracted/squashfs-root/co.anysphere.cursor.png'}",
         "executable": "cursor %F",
         "mime_types": [
           "application/x-cursor-workspace"
@@ -55,9 +55,9 @@
         "website": "https://cursor.com",
         "api_url": "https://www.cursor.com/api/download?releaseTrack=stable&platform=linux-x64",
         "commit_sha": "5bc9968f8fd296fb222e9752a5194c9ae05aa76c",
-        "release_date": "2026-12-25T15:16:28.987876+00:00"
+        "release_date": "2026-12-25T23:35:38.165297+00:00"
       },
-      "last_updated": "2026-12-25T15:16:28.987895+00:00",
+      "last_updated": "2026-12-25T23:35:38.165314+00:00",
       "conversion_status": "completed"
     },
     {
@@ -88,14 +88,14 @@
         "website": "https://cursor.com",
         "api_url": "https://www.cursor.com/api/download?releaseTrack=stable&platform=linux-arm64",
         "commit_sha": "5bc9968f8fd296fb222e9752a5194c9ae05aa76c",
-        "release_date": "2026-12-25T15:16:33.567060+00:00"
+        "release_date": "2026-12-25T23:35:44.256159+00:00"
       },
-      "last_updated": "2026-12-25T15:16:33.567075+00:00",
+      "last_updated": "2026-12-25T23:35:44.256177+00:00",
       "conversion_status": "failed"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-25T15:16:33.590492+00:00",
+    "last_updated": "2026-12-25T23:35:44.273754+00:00",
     "total_applications": 2,
     "version": "1.0.0"
   }
